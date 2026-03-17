@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    tools:context=".SecondActivity">
+
+    <TextView
+        android:id="@+id/menuTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Our offer MENU"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Yoga Section -->
+    <TextView
+        android:id="@+id/yogaTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:text="Yoga exercising"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toStartOf="@+id/yogaButton"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/menuTitle" />
+
+    <Button
+        android:id="@+id/yogaButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:text="Go to yoga"
+        app:layout_constraintBottom_toBottomOf="@+id/yogaTextView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/yogaTextView"
+        app:layout_constraintTop_toTopOf="@+id/yogaTextView" />
+
+    <!-- Martial Arts Section -->
+    <TextView
+        android:id="@+id/martialArtsTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="Martial sports"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toStartOf="@+id/martialArtsButton"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/yogaButton" />
+
+    <Button
+        android:id="@+id/martialArtsButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:text="Go to martial arts"
+        app:layout_constraintBottom_toBottomOf="@+id/martialArtsTextView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/martialArtsTextView"
+        app:layout_constraintTop_toTopOf="@+id/martialArtsTextView" />
+
+    <!-- Rehabilitation Section -->
+    <TextView
+        android:id="@+id/rehabTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="Rehabilitation exercising"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toStartOf="@+id/rehabButton"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/martialArtsButton" />
+
+    <Button
+        android:id="@+id/rehabButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:text="Go to rehabilitation"
+        app:layout_constraintBottom_toBottomOf="@+id/rehabTextView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/rehabTextView"
+        app:layout_constraintTop_toTopOf="@+id/rehabTextView" />
+
+    <!-- Coaches Section -->
+    <TextView
+        android:id="@+id/coachesTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="For fitness coaches"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toStartOf="@+id/coachesButton"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/rehabButton" />
+
+    <Button
+        android:id="@+id/coachesButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:text="Please, visit coaches page"
+        app:layout_constraintBottom_toBottomOf="@+id/coachesTextView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/coachesTextView"
+        app:layout_constraintTop_toTopOf="@+id/coachesTextView" />
+
+    <!-- Return Button -->
+    <Button
+        android:id="@+id/returnButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="Return to starting page"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
